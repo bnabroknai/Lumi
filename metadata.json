@@ -1,0 +1,5 @@
+{
+  "name": "Lumi and the Sparkle Fox",
+  "description": "An interactive 19-day narrated book about Lumi and her magical Sparkle Fox friend, featuring watercolor illustrations and gentle life lessons.",
+  "requestFramePermissions": ["microphone"]
+}
